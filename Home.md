@@ -10,7 +10,7 @@ powered by
 ![docker](images/docker.png)
 
 Table of content
- * [How to setup](Setup)
- * [Samples of use](Sample)
- * [Supported containers](Containers)
- * [Textkit](Textkit)
+ * [How to setup](Setup.md)
+ * [Samples of use](Sample.md)
+ * [Supported containers](Containers.md)
+ * [Textkit](Textkit.md)

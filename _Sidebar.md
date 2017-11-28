@@ -1,4 +1,4 @@
- * [How to setup](Setup.md)
- * [Samples of use](Sample.md)
- * [Supported containers](Containers.md)
- * [Textkit](Textkit.md)
+ * [How to setup](Setup)
+ * [Samples of use](Sample)
+ * [Supported containers](Containers)
+ * [Textkit](Textkit)

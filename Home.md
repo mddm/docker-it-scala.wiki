@@ -8,9 +8,3 @@ Set of utility classes to make integration testing with dockerised services in S
 
 powered by
 ![docker](images/docker.png)
-
-Table of content
- * [How to setup](Setup.md)
- * [Samples of use](Sample.md)
- * [Supported containers](Containers.md)
- * [Textkit](Textkit.md)

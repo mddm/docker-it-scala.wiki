@@ -1,4 +1,4 @@
-# Welcome to the docker-it-scala wiki!
+## Welcome to the docker-it-scala wiki!
 
 [![Build Status](https://travis-ci.org/whisklabs/docker-it-scala.svg?branch=master)](https://travis-ci.org/whisklabs/docker-it-scala)
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.whisk/docker-testkit-core_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.whisk/docker-testkit-core_2.12)
@@ -10,7 +10,7 @@ powered by
 ![docker](images/docker.png)
 
 Table of content
-[How to setup](Setup.md)
-[Samples of use](Sample.md)
-[Supported containers](Containers.md)
-[Textkit](Textkit.md)
+ * [How to setup](Setup.md)
+ * [Samples of use](Sample.md)
+ * [Supported containers](Containers.md)
+ * [Textkit](Textkit.md)

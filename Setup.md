@@ -1,4 +1,4 @@
-## Setup
+## Setup envirounment
 
 docker-it-scala can work with two underlying libraries to communicate to docker engine through *REST API* or *unix socket*.
 - [Spotify's docker-client](https://github.com/spotify/docker-client) (used in Whisk)

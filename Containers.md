@@ -1,4 +1,4 @@
-# Defining Containers
+## Defining Containers
 
 There are two ways to define a docker container.
 

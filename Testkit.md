@@ -1,4 +1,4 @@
-# Testkit
+## Testkit configurations
 
 There are two testkits available -- one for `scalatest` and one for
 `specs2`.
